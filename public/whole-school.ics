@@ -267,4 +267,147 @@ DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/christingle
  -service/484614\nTimes are published by the school. No duration is invente
  d when the source has no valid end time.
 END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502760@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Break-up for Christmas - Staggered finish
+URL:https://www.smallwood.cheshire.sch.uk/event/break-up-for-christmas-stag
+ gered-finish/502760
+DTSTART:20261218T131000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/break-up-fo
+ r-christmas-staggered-finish/502760\nTimes are published by the school. No
+  duration is invented when the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502761@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Staff inset training day
+URL:https://www.smallwood.cheshire.sch.uk/event/staff-inset-training-day/50
+ 2761
+DTSTART:20270104T084500Z
+DTEND:20270104T235959Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/staff-inset
+ -training-day/502761\nTimes are published by the school. No duration is in
+ vented when the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502762@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Children return
+URL:https://www.smallwood.cheshire.sch.uk/event/children-return/502762
+DTSTART:20270105T083000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/children-re
+ turn/502762\nTimes are published by the school. No duration is invented wh
+ en the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502763@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:SSP Meetings
+URL:https://www.smallwood.cheshire.sch.uk/event/ssp-meetings/502763
+DTSTART:20270112T153000Z
+DTEND:20270112T173000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/ssp-meeting
+ s/502763\nTimes are published by the school. No duration is invented when 
+ the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502764@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:SSP Meetings
+URL:https://www.smallwood.cheshire.sch.uk/event/ssp-meetings/502764
+DTSTART:20270113T153000Z
+DTEND:20270113T173000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/ssp-meeting
+ s/502764\nTimes are published by the school. No duration is invented when 
+ the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502793@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Parents' Evening
+URL:https://www.smallwood.cheshire.sch.uk/event/parents-evening/502793
+DTSTART:20270120T153000Z
+DTEND:20270120T173000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/parents-eve
+ ning/502793\nTimes are published by the school. No duration is invented wh
+ en the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502795@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Parents' Evening
+URL:https://www.smallwood.cheshire.sch.uk/event/parents-evening/502795
+DTSTART:20270121T153000Z
+DTEND:20270121T173000Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/parents-eve
+ ning/502795\nTimes are published by the school. No duration is invented wh
+ en the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502796@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Break-up for half-term
+URL:https://www.smallwood.cheshire.sch.uk/event/break-up-for-half-term/5027
+ 96
+DTSTART:20270212T151500Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/break-up-fo
+ r-half-term/502796\nTimes are published by the school. No duration is inve
+ nted when the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502797@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:World Book Day
+URL:https://www.smallwood.cheshire.sch.uk/event/world-book-day/502797
+DTSTART:20270304T083000Z
+DTEND:20270304T235959Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/world-book-
+ day/502797\nTimes are published by the school. No duration is invented whe
+ n the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502798@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Break-up for Easter holiday
+URL:https://www.smallwood.cheshire.sch.uk/event/break-up-for-easter-holiday
+ /502798
+DTSTART:20270325T151500Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/break-up-fo
+ r-easter-holiday/502798\nTimes are published by the school. No duration is
+  invented when the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502799@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Good Friday
+URL:https://www.smallwood.cheshire.sch.uk/event/good-friday/502799
+DTSTART:20270326T000000Z
+DTEND:20270326T235959Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/good-friday
+ /502799\nTimes are published by the school. No duration is invented when t
+ he source has no valid end time.
+END:VEVENT
 END:VCALENDAR

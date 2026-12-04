@@ -46,4 +46,31 @@ DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/hazel-class
  -forest-school/500272\nTimes are published by the school. No duration is i
  nvented when the source has no valid end time.
 END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502766@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Bikeability Years 4 and 6
+URL:https://www.smallwood.cheshire.sch.uk/event/bikeability-years-4-and-6/5
+ 02766
+DTSTART:20270119T083000Z
+DTEND:20270119T235959Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/bikeability
+ -years-4-and-6/502766\nTimes are published by the school. No duration is i
+ nvented when the source has no valid end time.
+END:VEVENT
+BEGIN:VEVENT
+UID:schoolspider-262-502767@smallwood-calendar
+DTSTAMP:20261204T204939Z
+LAST-MODIFIED:20261204T204939Z
+SEQUENCE:0
+SUMMARY:Bikeability
+URL:https://www.smallwood.cheshire.sch.uk/event/bikeability/502767
+DTSTART:20270120T083000Z
+DTEND:20270120T235959Z
+DESCRIPTION:Source: https://www.smallwood.cheshire.sch.uk/event/bikeability
+ /502767\nTimes are published by the school. No duration is invented when t
+ he source has no valid end time.
+END:VEVENT
 END:VCALENDAR

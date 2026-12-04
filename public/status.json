@@ -1,10 +1,10 @@
 {
-  "updated_at": "20261204T075535Z",
-  "source_events": 1966,
+  "updated_at": "20261204T204939Z",
+  "source_events": 1979,
   "categories": 9,
   "feeds": {
-    "whole-school": 20,
+    "whole-school": 31,
     "year-5": 46,
-    "year-6": 3
+    "year-6": 5
   }
 }
